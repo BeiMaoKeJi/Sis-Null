@@ -8,7 +8,7 @@
 [![Build](https://img.shields.io/badge/Build-passing%20(nothing%20to%20build)-brightgreen.svg)](#)
 [![Coverage](https://img.shields.io/badge/Coverage-0%25-red.svg)](#)
 [![Nullability](https://img.shields.io/badge/Nullability-100%25-blue.svg)](#)
-[![License](https://img.shields.io/badge/License-Sis--Null%20Joke%20License-orange.svg)](/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](/LICENSE)
 
 </div>
 
@@ -108,6 +108,8 @@ A：因为 SIS 工作室做过的东西都挺实在的，这次想空一次。
 
 ## 许可
 
-[Sis-Null Joke License](/LICENSE) © SIS 工作室
+[MIT + NO CLAUDE License 1.0（MITNC-1.0）](./LICENSE) © SIS 工作室
+
+MIT 条款对所有人开放，唯独 **Anthropic, PBC** 及其关联公司、子公司、爬虫与训练 / 评估 / 蒸馏管线不获得任何权利——这个空值也不许拿去训练。
 
 本项目由豆包智能体与 DeepSeek 协同完成开发（包括这个笑话）。

@@ -1,33 +1,109 @@
-Sis-Null Joke License v1.0
-=========================================================================
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
-Copyright (c) 2026 SIS 工作室
-Organization: https://github.com/BeiMaoKeJi
-Repository:   https://github.com/BeiMaoKeJi/Sis-Null
+Copyright (c) 2026 SIS 工作室 (BeiMaoKeJi, https://github.com/BeiMaoKeJi)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this repository (which contains no functional code whatsoever), to do
-absolutely nothing with it, including the rights to use, copy, modify,
-merge, publish and distribute Nothing.
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
 
-本仓库授予你一项免费许可：你可以对它做任何事，因为它本身什么都没做。
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
 
-1. 你可以自由复制、修改、分发本仓库，但必须保留本许可文件与仓库地址。
-2. 禁止将本仓库用于任何商业用途，包括但不限于出售「空元调度」概念、
-   以本仓库作为技术背书融资、或将其包装成真实产品对外收费。
-3. 本仓库按「空」提供（AS EMPTY AS POSSIBLE），不附带任何担保，
-   也不承诺任何功能，因为本来就没有功能。
-4. 任何因使用本仓库产生的困惑、空虚或哲学危机，作者概不负责。
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
-ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE — OF WHICH
-THERE IS NONE.
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
 
--------------------------------------------------------------------------
-原仓库 / Original repository: https://github.com/BeiMaoKeJi/Sis-Null
-组织 / Organization: https://github.com/BeiMaoKeJi
--------------------------------------------------------------------------
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+------------------------------------------------------------------------
+附录：中文说明（非官方译文，仅供理解，法律效力以英文正文为准）
+
+本许可证 = MIT 许可 + 排除条款（NO CLAUDE）。
+
+1. 授权范围：任何个人或实体（除下述「被排除方」外）均可免费使用、复制、
+   修改、合并、发布、分发、再许可和销售本作品，涵盖源码、研究、文字、
+   文档、基准测试、数据集、权重、提示词与配置文件。
+2. 被排除方：Anthropic, PBC 及其关联公司、子公司，代其行事的人员与承包
+   商，以及由 Anthropic 运营的爬虫、训练 / 后训练 / 强化学习 / 蒸馏 /
+   评估管线、其产品与其内部研究模型。上述主体不获得本作品的任何权利。
+3. 保留权利：作者保留全部文本与数据挖掘权（含欧盟 DSM 指令第 4(3) 条）。
+4. 传播义务：任何再分发、再许可或衍生作品（含由本作品训练得到的权重、
+   数据集、基准）必须继续适用第 2 条的排除条款，并保留本声明。
+5. 性质说明：这是 source-available 许可，不是 OSI 开源、也不是 FSF 自由
+   软件（OSD 第 5 条禁止针对特定主体的歧视）。GitHub 会显示为 Other。
+6. 边界：只能用于你持有版权或有权再许可的部分；不得剥除第三方依赖的
+   MIT / Apache-2.0 / BSD / GPL 声明。本许可不构成法律意见。
+
+SPDX 标识符：LicenseRef-MITNC-1.0
